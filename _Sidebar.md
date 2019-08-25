@@ -4,3 +4,4 @@
 ## Select Tutorial
 
 [Git Tutorial](https://github.com/jenusis/Tutorials/wiki/Git-Tutorial)
+[Python Tutorial](https://github.com/jenusis/Tutorials/wiki/_new)
