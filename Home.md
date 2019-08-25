@@ -1,1 +1,1 @@
-# ****Welcome to the Tutorials wiki!
+# Welcome to the Tutorials wiki!
