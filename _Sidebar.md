@@ -5,3 +5,4 @@
 
 * [Git Tutorial](https://github.com/jenusis/Tutorials/wiki/Git-Tutorial)
 * [Python Tutorial](https://github.com/jenusis/Tutorials/wiki/Python-Tutorial)
+* [GitHub Tutorial](https://github.com/jenusis/Tutorials/wiki/Github)
