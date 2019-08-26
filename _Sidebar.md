@@ -7,3 +7,4 @@
 * [Python Tutorial](https://github.com/jenusis/Tutorials/wiki/Python-Tutorial)
 * [GitHub Tutorial](https://github.com/jenusis/Tutorials/wiki/Github)
 * [Unit Test](https://github.com/jenusis/Tutorials/wiki/UnitTest)
+* [PyTest](https://github.com/jenusis/Tutorials/wiki/PyTest)
