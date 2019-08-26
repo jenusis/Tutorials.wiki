@@ -8,3 +8,4 @@
 * [GitHub Tutorial](https://github.com/jenusis/Tutorials/wiki/Github)
 * [Unit Test](https://github.com/jenusis/Tutorials/wiki/UnitTest)
 * [PyTest](https://github.com/jenusis/Tutorials/wiki/PyTest)
+* [Continuous Integration](https://github.com/jenusis/Tutorials/wiki/Continuos-Integration)
